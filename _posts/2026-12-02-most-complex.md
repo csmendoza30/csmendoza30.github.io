@@ -1,16 +1,16 @@
 ---
 layout: post
-title: Most Complex [Circuitry] Piece
+title: Most Complex Piece
 subtitle: oh boy
 tags: [textiles]
 author: Cici
 ---
-I knew from the beginning that I wanted to hide the circuitry as much as possible, so I thought I would hide the Arduino board in the boat and tuck the buzzer and vibe board under the boat seats. I think that helps with immersion. This piece, like the others, is inspired by stardew valley.
+I knew from the beginning that I wanted to hide the circuitry as much as possible, so I thought I would hide the Arduino board in the boat and tuck the buzzer and vibe board under the boat seats. I think that helps with immersion. This piece, like the others, is inspired by Stardew Valley. I now present to you...
 
-An update, as of midnight tonight: This piece is "Woodboat Willie," a boat with many circuitry parts connected including a buzzer for music and multiple homemade switches and buttons. This piece is the heart of the fishing game.
+## Ol' Mariner
 
-![plushy front](../assets/img/WoodboatWillie.png)
-This is my paper prototype. It shows all the components of the boat in 3d. I still plan on making the plushy, but that's a lower priority than the boat right now.
+![plushy front](../assets/img/RevBoatProt.jpg)
+This is my paper prototype. It shows all the components of both layers of the boat. The bottom layer, the Arduino, has conductive thread extending from every single pin except for the left power. And the male snaps are actually on the very bottom of the boat, since they connect to piece 1, Dancing Jellies. The top layer has the vibe board (pin 11) and buzzer (A4), both of which will be hidden under boat seats. Between them is a trace (A5)that connects to a fishing rod, which is part of the fishing game. It also has female snaps and patches to connect to piece 3, Nighttime Catch. 
 
 ![plushy front](../assets/img/boat-alligator.jpeg)
 Above is the alligator prototype for Woodboat Willie. Four data pins are used and connected to a sheet of conductive fabric, which is also connected to a ground pin. Both red clips are interactable buttons, one of which toggles the music and the other is used to catch a fish at the correct time interval. The green clip connects to a vibe board, which gives the queue for when to catch a fish (it also interrupts the music upon a successful catch). The yellow clip connects to the buzzer.
