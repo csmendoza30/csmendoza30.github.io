@@ -26,7 +26,7 @@ When every piece is put together, they ultimately make a game. Ol' Mariner has a
 If you want to check out the posts about the individual pieces, you can find them here (TBA):
 - [Dancing Jellies](https://csmendoza30.github.io/2026-11-18-simplest-circuit/)
 - [Ol' Mariner](https://csmendoza30.github.io/2026-12-02-most-complex/)
-- Nighttime Catch
+- [Nighttime Catch](https://csmendoza30.github.io/2026-12-09-last-piece/)
 
 ### On The End of Electronic Textiles
 My main takeaway from this class is the importance of preparation. This concept extends to every coding task that I started writing without a plan in mind and spent too long debugging. It extends to every embroidery assignment where I miscalculated the workload and spent too long on. And it especially extends to my final creation, which would have been impossible to put together if I hadn't planned how each piece fits. Despite all of my preparation, there was always some wrinkle that I never foresaw, which could mean the difference between completing an assignment in 20 minutes and it taking two hours.
