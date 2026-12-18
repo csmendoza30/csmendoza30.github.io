@@ -25,7 +25,7 @@ When every piece is put together, they ultimately make a game. Ol' Mariner has a
 
 If you want to check out the posts about the individual pieces, you can find them here (TBA):
 - [Dancing Jellies](https://csmendoza30.github.io/2026-11-18-simplest-circuit/)
-- Ol' Mariner
+- [Ol' Mariner](https://csmendoza30.github.io/2026-12-02-most-complex/)
 - Nighttime Catch
 
 ### On The End of Electronic Textiles
