@@ -23,7 +23,7 @@ The final piece, **Nighttime Catch** is the ship’s cargo: a bucket of fish, a 
 
 When every piece is put together, they ultimately make a game. Ol' Mariner has a vibe board under the second seat that shakes at random intervals, indicating a fish. Then the player has a half of a second to touch the fish patch in Dancing Jellies with a hook to catch it. On a successful catch, the buzzer plays a short *ding* and the player's streak increases. More successful fish in a row gives the player more dings, and they even interrupt the music if it's playing. Touching the fish too early resets the timer, while failing to touch it in time resets the streak. That's right, I knew people would try holding the hook against the fish to outsmart the game. I outsmarted your outsmarting!
 
-If you want to check the posts about the individual pieces, you can find them here:
+If you want to check out the posts about the individual pieces, you can find them here (TBA):
 - Dancing Jellies
 - Ol' Mariner
 - Nighttime Catch
