@@ -6,10 +6,14 @@ tags: [sewing]
 author: Cici
 ---
 
-Perhaps my plushy's theme was foreshadowing. It's technically the 10th now, and I've just gotten to a decent place with the final piece of my project: **Nighttime Catch**. This piece is made of two connected shapes that are meant to look like a fishing bucket and a lantern on a box, but the final details will come later. When the light sensor (at the top of the bucket) senses that it's dark enough, the yellow LED on the box turns on. I really wanted a lantern component for my project, because I thought that would add to the overall asthetics of a peaceful night out on the ocean.
-![Dancing Jellies Paper Prototype](../assets/img/fish-paper-bottom.jpeg)
-![Dancing Jellies Paper Prototype](../assets/img/fish-paper-top.jpeg)
-This was the improved paper prototype of my piece. The light sensor uses pin A9, because it needs an A-pin, and pin 11 (that I originally planned to use) would not work. I had also planned to add a mini "quilt" or "satchel" to help cover up the exposed patches on the boat, but I didn't get around to making them. 
+Behold...
+
+## Nighttime Catch
+This piece is made of two connected shapes that are meant to look like a fishing bucket and a lantern on a box. When the light sensor (at the top of the bucket) senses that it's dark enough, the yellow LED on the box turns on. I really wanted a lantern component for my project, because I thought that would add to the overall asthetics of a peaceful night out on the ocean.
+![Nighttime Catch paper prototype bottom](../assets/img/RevCatchBot.jpg)
+![Nighttime Catch paper prototype top](../assets/img/RevCatchTop.jpg)
+This was the improved paper prototype of my piece. The light sensor uses pin A9, because it needs an A-pin. Pin 11, which originally planned to use, I would not work because it needs an analog data pin. The sensor's power comes from one snap, while the other snap is the negative trace that both components share.
+
 ![Dancing Jellies Paper Prototype](../assets/img/fish-aligator.jpeg)
 This is the alligator prototype of my piece. The clips hold onto parts of the boat with exposed pins that connect to the Arduino board inside. They run through the light sensor and yellow LED on pin A9 and pin 10 respectively. In this stage, I also figured out how to use analog write with pin 10, but that required writing to pin 3, which was already being used as a button. So instead of a fluctuating light, the lantern simply turns on and off.
 ![Dancing Jellies Paper Prototype](../assets/img/fish-off.jpeg)
